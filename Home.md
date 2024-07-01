@@ -2,4 +2,8 @@
 Welcome to the Automatic-Plant-Watering-System wiki!
 
 ## Contents
-- [Introduction](introduction)
+- [Introduction](Introduction)
+- [Installation](Installation)
+- [Usage](Usage)
+- [Hardware Setup](Hardware-Setup)
+- [Troubleshooting](Troubleshooting)
