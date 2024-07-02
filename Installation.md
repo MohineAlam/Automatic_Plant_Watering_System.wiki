@@ -28,4 +28,7 @@ Your moisture sensor is now assembled!!!
 ### Placing the screws
 - Place the screws into the plant soil - at least 5cm apart from each other
 
-Move to Software Set-up
+# Software Set-up
+## Python
+- Check if python is already installed:
+python --version
