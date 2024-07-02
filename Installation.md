@@ -8,7 +8,8 @@
 - Shrink tube
 
 ## Software
-- IC2 tools - tools for communication between integrated circuits
+- Python
+- Virtual environment
 - Explorer Hat Pro library
 
 
@@ -25,4 +26,7 @@ Your moisture sensor is now assembled!!!
 - Insert wire b to analogue one
 - Insert wire c to output one
 
-## Software
+## Electrode position
+- Place the screws into the plant soil - at least 5cm apart from each other
+
+Move to Software Set-up
