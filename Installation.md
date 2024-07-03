@@ -30,5 +30,17 @@ Your moisture sensor is now assembled!!!
 
 # Software Set-up
 ## Python
-- Check if python is already installed:
-python --version
+- Check if python3 is already installed:
+python3 --version
+- if not, follow these commands to install it:
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt install python3
+## Virtual environment
+- you will run all your scripts in this contained environment
+- first install some development tools:
+sudo apt install python3-venv
+- create a virtual environment named myenv:
+python3 -m venv myenv
+- activate the environment
+source myenv/bin/activate
